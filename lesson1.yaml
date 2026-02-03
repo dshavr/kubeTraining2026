@@ -1,0 +1,31 @@
+user:
+  isAdmin: true
+  name: "Ivan Ivanov"
+  age: 30
+  position: "Manager"
+  skills:
+    - skill: "Reading"
+      level: 5
+      description: |
+        He
+		can
+		read!
+    - skill: "writing"
+      level: 4
+      description: |
+        He
+		can 
+		write!
+  residence:
+    country: "Russia"
+    city: "Moscow"
+    street: "Central"
+    house: "1"
+    apartment: "2" 
+  pets:
+    - type: "Cat"
+      breed: "Siamese"
+      canMeow: true
+    - type: "Dog"
+      breed: "Poodle"
+      canMeow: false
